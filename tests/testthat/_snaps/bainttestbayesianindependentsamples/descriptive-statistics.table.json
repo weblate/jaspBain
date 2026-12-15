@@ -1,0 +1,81 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 115,
+      "group": "1",
+      "lowerCI": 50.31275883700438,
+      "mean": 51.426086956521736,
+      "sd": 6.091496617827495,
+      "se": 0.5680349885503748,
+      "upperCI": 52.53941507603909,
+      "v": "age"
+    },
+    {
+      "N": 125,
+      "group": "2",
+      "lowerCI": 49.497526347968,
+      "mean": 50.632,
+      "sd": 6.471445966955593,
+      "se": 0.5788237237931825,
+      "upperCI": 51.766473652032,
+      "v": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "group",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptive Statistics"
+}

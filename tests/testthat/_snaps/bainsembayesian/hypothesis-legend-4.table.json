@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "A~B &gt; A~peabody = A~age = 0",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "A~B &gt; A~peabody &gt; A~age = 0",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "A~B &gt; A~peabody &gt; A~age &gt; 0",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Legend"
+}

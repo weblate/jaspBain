@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "site1 = site2 = site3 = site4 = site5",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "site1 &lt; site2 &lt; site3 &lt; site4 &lt; site5",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "site1 &gt; site2 &gt; site3 &gt; site4 &gt; site5",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Legend"
+}

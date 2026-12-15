@@ -1,0 +1,95 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Gu, X., Mulder, J., and Hoijtink, H. (2017). Approximate adjusted fractional Bayes factors: A general method for testing informative hypotheses. British Journal of Mathematical and Statistical Psychology, 71, 229-261. DOI: 10.1111/bmsp.12110",
+    "Hoijtink, H., Gu, X., and Mulder, J. (2018). Bayesian evaluation of informative hypotheses for multiple populations. British Journal of Mathematical and Statistical Psychology, 72, 219-243. DOI: 10.1111/bmsp.12145",
+    "Hoijtink, H., Mulder, J., van Lissa, C., and Gu, X. (2018). A Tutorial on testing hypotheses using the Bayes factor. Psychological Methods, 24, 539-556. DOI: 10.1037/met0000201."
+  ],
+  "data": [
+    {
+      "BF[equal]": "",
+      "BF[greater]": 1.3812226478770786e-43,
+      "BF[less]": 138.00228976302296,
+      "Variable": "postnumb - prenumb",
+      "pmp[equal]": 1.3812226478770786e-43,
+      "pmp[greater]": 1,
+      "pmp[less]": 1.000869369811841e-45,
+      "type[equal]": "H0: Equal",
+      "type[greater]": "H1: Bigger",
+      "type[less]": "H2: Smaller"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The null hypothesis H0 with equal means is tested against the other hypotheses. The alternative hypothesis H1 states that the mean of variable 1 is bigger than the mean of variable 2. The alternative hypothesis H2 states that the mean of variable 1 is smaller than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
+    }
+  ],
+  "name": "bainContainer_mainResultsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "type[equal]",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF[equal]",
+        "title": "BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pmp[equal]",
+        "title": "Posterior probability",
+        "type": "number"
+      },
+      {
+        "name": "type[greater]",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF[greater]",
+        "title": "BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pmp[greater]",
+        "title": "Posterior probability",
+        "type": "number"
+      },
+      {
+        "name": "type[less]",
+        "title": "Hypothesis",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF[less]",
+        "title": "BF",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "pmp[less]",
+        "title": "Posterior probability",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bain Paired Samples T-Test"
+}

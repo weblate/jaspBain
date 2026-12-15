@@ -1,0 +1,101 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 60,
+      "lowerCI": 26.829906665970707,
+      "mean": 29.666666666666657,
+      "sd": 11.426503041237613,
+      "se": 1.4473531264206645,
+      "upperCI": 32.5034266673626,
+      "v": "site1"
+    },
+    {
+      "N": 55,
+      "lowerCI": 36.018918993237975,
+      "mean": 38.981818181818184,
+      "sd": 12.990724481680095,
+      "se": 1.5117110375247604,
+      "upperCI": 41.94471737039839,
+      "v": "site2"
+    },
+    {
+      "N": 64,
+      "lowerCI": 20.44081894002932,
+      "mean": 23.187500000000007,
+      "sd": 11.36113536691632,
+      "se": 1.401393638677118,
+      "upperCI": 25.934181059970694,
+      "v": "site3"
+    },
+    {
+      "N": 43,
+      "lowerCI": 21.97466191690748,
+      "mean": 25.325581395348863,
+      "sd": 8.940866396263624,
+      "se": 1.709684210971738,
+      "upperCI": 28.676500873790246,
+      "v": "site4"
+    },
+    {
+      "N": 18,
+      "lowerCI": 26.543030746857088,
+      "mean": 31.72222222222223,
+      "sd": 8.511622196637997,
+      "se": 2.6424931867207477,
+      "upperCI": 36.90141369758737,
+      "v": "site5"
+    }
+  ],
+  "footnotes": [],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptive Statistics"
+}

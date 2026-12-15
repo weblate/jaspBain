@@ -31,19 +31,13 @@ test_that("age plot matches", {
 })
 
 test_that("Descriptive Statistics table results match", {
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(115, 1, 50.3127588370044, 51.4260869565217, 6.0914966178275, 0.568034988550375,
-			 52.5394150760391, "age", 125, 2, 49.497526347968, 50.632, 6.47144596695559,
-			 0.578823723793183, 51.766473652032, ""))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
+	jaspTools::expect_snapshot_table(table, "descriptive-statistics")
 })
 
-test_that("Bain Independent Samples Welch's T-Test table results match", {
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("", 5.73744721273447, 29.3003302598868, "age", 0.827524901085719,
-			 0.144232246572831, 0.0282428523414506, "H0: Equal", "H1: Bigger",
-			 "H2: Smaller"))
+test_that("Welch table for age: equal, bigger, or smaller", {
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "welch-table-for-age-equal-bigger-or-smaller")
 })
 
 test_that("age plot matches", {
@@ -75,18 +69,13 @@ results <- jaspTools::runAnalysis("BainTTestBayesianIndependentSamples", "sesame
 
 
 test_that("Descriptive Statistics table results match", {
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(115, 1, 27.709094405675, 30.095652173913, 13.0578832229393, 1.21765388908315,
-			 32.4822099421511, "postnumb", 125, 2, 26.7239441460813, 28.856,
-			 12.1620138400333, 1.08780358758431, 30.9880558539187, ""))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
+	jaspTools::expect_snapshot_table(table, "descriptive-statistics-2")
 })
 
-test_that("Bain Independent Samples Welch's T-Test table results match", {
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(5.79280615163151, "", "postnumb", "H0: Equal", "H1: Not equal",
-			 0.852785435403627, 0.147214564596373))
+test_that("Welch table for postnumb: equal or not equal", {
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "welch-table-for-postnumb-equal-or-not-equal")
 })
 
 # ==================================================================================================
@@ -99,7 +88,7 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 # tt <- t_test(x,y,paired = FALSE, var.equal = FALSE)
 # bainResult <- bain(tt,"x=y;x>y", fraction = 4)
 
-test_that("Bain Independent Samples Welch's T-Test table results match", {
+test_that("Welch table for postnumb: equal or bigger", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianIndependentSamples")
 	options$variables <- c("postnumb")
 	options$groupingVariable <- "sex"
@@ -109,10 +98,8 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 	options$bayesFactorType <- "BF01"
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianIndependentSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(3.73180139745868, "", "postnumb", "H0: Equal", "H1: Bigger", 0.788663995801457,
-			 0.211336004198543))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "welch-table-for-postnumb-equal-or-bigger")
 })
 
 # ==================================================================================================
@@ -125,7 +112,7 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 # tt <- t_test(x,y,paired = FALSE, var.equal = FALSE)
 # bainResult <- bain(tt,"x=y;x<y", fraction = 4)
 
-test_that("Bain Independent Samples Welch's T-Test table results match", {
+test_that("Welch table for postnumb: equal or smaller", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianIndependentSamples")
 	options$variables <- c("postnumb")
 	options$groupingVariable <- "sex"
@@ -135,10 +122,8 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 	options$bayesFactorType <- "BF01"
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianIndependentSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(12.9384998340372, "", "postnumb", "H0: Equal", "H1: Smaller",
-			 0.928256267754293, 0.0717437322457074))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "welch-table-for-postnumb-equal-or-smaller")
 })
 
 # ==================================================================================================
@@ -151,7 +136,7 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 # tt <- t_test(x,y,paired = FALSE, var.equal = FALSE)
 # bainResult <- bain(tt,"x>y;x<y", fraction = 4)
 
-test_that("Bain Independent Samples Welch's T-Test table results match", {
+test_that("Welch table for postnumb: bigger or smaller", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianIndependentSamples")
 	options$variables <- c("postnumb")
 	options$groupingVariable <- "sex"
@@ -161,10 +146,8 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 	options$bayesFactorType <- "BF01"
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianIndependentSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(3.46709228493461, "", "postnumb", "H1: Bigger", "H2: Smaller",
-			 0.77614073401337, 0.22385926598663))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "welch-table-for-postnumb-bigger-or-smaller")
 })
 
 # ==================================================================================================
@@ -177,7 +160,7 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 # tt <- t_test(x,y,paired = FALSE, var.equal = FALSE)
 # bainResult <- bain(tt,"x=y;x>y;x<y", fraction = 4)
 
-test_that("Bain Independent Samples Welch's T-Test table results match", {
+test_that("Welch table for postnumb: equal, bigger, or smaller", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianIndependentSamples")
 	options$variables <- list("postnumb")
 	options$groupingVariable <- "sex"
@@ -187,11 +170,8 @@ test_that("Bain Independent Samples Welch's T-Test table results match", {
 	options$bayesFactorType <- "BF01"
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianIndependentSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("", 3.73180139745868, 12.9384998340372, "postnumb", 0.743353041114553,
-			 0.19919415905165, 0.057452799833797, "H0: Equal", "H1: Bigger",
-			 "H2: Smaller"))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "welch-table-for-postnumb-equal-bigger-or-smaller")
 })
 
 # ==================================================================================================

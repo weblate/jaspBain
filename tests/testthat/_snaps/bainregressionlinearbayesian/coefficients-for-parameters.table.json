@@ -1,0 +1,90 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 240,
+      "lowerCI": -0.04869094068668201,
+      "mean": 0.0098236736503201,
+      "se": 0.029854943661494774,
+      "upperCI": 0.06833828798732221,
+      "v": "peabody"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.06330988389451041,
+      "mean": 0.16764932118928189,
+      "se": 0.05323538499573853,
+      "upperCI": 0.27198875848405335,
+      "v": "prenumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": -0.04680544916596107,
+      "mean": 0.04203752264669331,
+      "se": 0.04532887977199399,
+      "upperCI": 0.13088049445934768,
+      "v": "postnumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": -0.035573419508746235,
+      "mean": 0.006694777540474373,
+      "se": 0.02156580293445531,
+      "upperCI": 0.04896297458969498,
+      "v": "funumb"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed coefficients are unstandardized."
+    }
+  ],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Coefficient",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients for Parameters"
+}

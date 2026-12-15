@@ -28,18 +28,13 @@ test_that("prenumb - postnumb plot matches", {
 })
 
 test_that("Descriptive Statistics table results match", {
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(240, -9.89599389735516, -8.69166666666667, 9.51923473009165, 0.61446395963807,
-			 -7.48733943597818, "prenumb - postnumb"))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_descriptivesTable"]]
+	jaspTools::expect_snapshot_table(table, "descriptive-statistics")
 })
 
-test_that("Bain Paired Samples T-Test table results match", {
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("", 276.004579526015, 2.76244529575384e-43, "prenumb - postnumb",
-			 2.76244529575384e-43, 1.00086936981184e-45, 1, "H0: Equal",
-			 "H1: Bigger", "H2: Smaller"))
+test_that("Paired table for pre-minus-post: equal, bigger, or smaller", {
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "paired-table-for-pre-minus-post-equal-bigger-or-smaller")
 })
 
 test_that("prenumb - postnumb plot matches", {
@@ -56,7 +51,7 @@ test_that("prenumb - postnumb plot matches", {
 # tt <- t_test(sesamesim$postnumb,sesamesim$prenumb,paired = TRUE)
 # bainAnalysis <- bain(tt,"difference=0", fraction = 4)
 
-test_that("Bain Paired Samples T-Test table results match", {
+test_that("Paired table for post-minus-pre: equal or not equal", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianPairedSamples")
 	options$seed <- 900
 	options$fraction <- 4
@@ -65,10 +60,8 @@ test_that("Bain Paired Samples T-Test table results match", {
 	options$pairs <- list(c("postnumb", "prenumb"))
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianPairedSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(2.76244529575384e-43, "", "postnumb - prenumb", "H0: Equal", "H1: Not equal",
-			 2.76244529575384e-43, 1))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "paired-table-for-post-minus-pre-equal-or-not-equal")
 })
 
 # ==================================================================================================
@@ -79,7 +72,7 @@ test_that("Bain Paired Samples T-Test table results match", {
 # tt <- t_test(sesamesim$postnumb,sesamesim$prenumb,paired = TRUE)
 # bainAnalysis <- bain(tt,"difference=0;difference>0", fraction = 4)
 
-test_that("Bain Paired Samples T-Test table results match", {
+test_that("Paired table for post-minus-pre: equal or bigger", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianPairedSamples")
 	options$seed <- 900
 	options$fraction <- 4
@@ -88,10 +81,8 @@ test_that("Bain Paired Samples T-Test table results match", {
 	options$pairs <- list(c("postnumb", "prenumb"))
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianPairedSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(1.38122264787692e-43, "", "postnumb - prenumb", "H0: Equal", "H1: Bigger",
-			 1.38122264787692e-43, 1))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "paired-table-for-post-minus-pre-equal-or-bigger")
 })
 
 # ==================================================================================================
@@ -102,7 +93,7 @@ test_that("Bain Paired Samples T-Test table results match", {
 # tt <- t_test(sesamesim$postnumb,sesamesim$prenumb,paired = TRUE)
 # bainAnalysis <- bain(tt,"difference=0;difference<0", fraction = 4)
 
-test_that("Bain Paired Samples T-Test table results match", {
+test_that("Paired table for post-minus-pre: equal or smaller", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianPairedSamples")
 	options$seed <- 900
 	options$fraction <- 4
@@ -111,10 +102,8 @@ test_that("Bain Paired Samples T-Test table results match", {
 	options$pairs <- list(c("postnumb", "prenumb"))
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianPairedSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(138.002289763008, "", "postnumb - prenumb", "H0: Equal", "H1: Smaller",
-			 0.992805873905351, 0.0071941260946489))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "paired-table-for-post-minus-pre-equal-or-smaller")
 })
 
 # ==================================================================================================
@@ -125,7 +114,7 @@ test_that("Bain Paired Samples T-Test table results match", {
 # tt <- t_test(sesamesim$postnumb,sesamesim$prenumb,paired = TRUE)
 # bainAnalysis <- bain(tt,"difference>0;difference<0", fraction = 4)
 
-test_that("Bain Paired Samples T-Test table results match", {
+test_that("Paired table for post-minus-pre: bigger or smaller", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianPairedSamples")
 	options$seed <- 900
 	options$fraction <- 4
@@ -134,10 +123,8 @@ test_that("Bain Paired Samples T-Test table results match", {
 	options$pairs <- list(c("postnumb", "prenumb"))
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianPairedSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list(9.99131385335528e+44, "", "postnumb - prenumb", "H1: Bigger",
-			 "H2: Smaller", 1, 1.00086936981184e-45))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "paired-table-for-post-minus-pre-bigger-or-smaller")
 })
 
 # ==================================================================================================
@@ -148,7 +135,7 @@ test_that("Bain Paired Samples T-Test table results match", {
 # tt <- t_test(sesamesim$postnumb,sesamesim$prenumb,paired = TRUE)
 # bainAnalysis <- bain(tt,"difference=0;difference>0;difference<0", fraction = 4)
 
-test_that("Bain Paired Samples T-Test table results match", {
+test_that("Paired table for post-minus-pre: equal, bigger, or smaller", {
 	options <- jaspTools::analysisOptions("BainTTestBayesianPairedSamples")
 	options$seed <- 900
 	options$fraction <- 4
@@ -157,11 +144,8 @@ test_that("Bain Paired Samples T-Test table results match", {
 	options$pairs <- list(c("postnumb", "prenumb"))
 	set.seed(1)
 	results <- jaspTools::runAnalysis("BainTTestBayesianPairedSamples", "sesame.csv", options)
-	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]][["data"]]
-	jaspTools::expect_equal_tables(table,
-		list("", 1.38122264787692e-43, 138.002289763008, "postnumb - prenumb",
-			 1.38122264787692e-43, 1, 1.00086936981184e-45, "H0: Equal",
-			 "H1: Bigger", "H2: Smaller"))
+	table <- results[["results"]][["bainContainer"]][["collection"]][["bainContainer_mainResultsTable"]]
+	jaspTools::expect_snapshot_table(table, "paired-table-for-post-minus-pre-equal-bigger-or-smaller")
 })
 
 # ==================================================================================================

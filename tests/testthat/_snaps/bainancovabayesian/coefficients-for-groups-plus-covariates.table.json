@@ -1,0 +1,122 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 60,
+      "lowerCI": 47.996998358907014,
+      "mean": 49.47023284392904,
+      "se": 0.7516640594636995,
+      "upperCI": 50.943467328951066,
+      "v": "site1"
+    },
+    {
+      "N": 55,
+      "lowerCI": 46.06020437379562,
+      "mean": 47.85621551288988,
+      "se": 0.9163490519524702,
+      "upperCI": 49.652226651984144,
+      "v": "site2"
+    },
+    {
+      "N": 64,
+      "lowerCI": 52.92979451986611,
+      "mean": 54.41432478351336,
+      "se": 0.757427317724733,
+      "upperCI": 55.89885504716061,
+      "v": "site3"
+    },
+    {
+      "N": 43,
+      "lowerCI": 50.79416024483555,
+      "mean": 52.483183635563705,
+      "se": 0.8617624630100121,
+      "upperCI": 54.17220702629186,
+      "v": "site4"
+    },
+    {
+      "N": 18,
+      "lowerCI": 47.60447241272781,
+      "mean": 50.18891631562353,
+      "se": 1.3186180579242714,
+      "upperCI": 52.77336021851925,
+      "v": "site5"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.004007164210869482,
+      "mean": 0.0687595426462479,
+      "se": 0.03303753484560784,
+      "upperCI": 0.1335119210816263,
+      "v": "peabody"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.08107604111183736,
+      "mean": 0.18540031588523795,
+      "se": 0.053227648873294196,
+      "upperCI": 0.28972459065863854,
+      "v": "prenumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": -0.0007458662580433623,
+      "mean": 0.08740499186177157,
+      "se": 0.04497575405218549,
+      "upperCI": 0.17555584998158652,
+      "v": "postnumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": -0.03965105920261598,
+      "mean": 0.0005340515418673261,
+      "se": 0.02050298426984289,
+      "upperCI": 0.04071916228635064,
+      "v": "funumb"
+    }
+  ],
+  "footnotes": [],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Coefficient",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients for Groups plus Covariates"
+}

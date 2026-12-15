@@ -1,0 +1,32 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "postnumb~prenumb.1 = postnumb~prenumb.2 &amp; postnumb~peabody.1 = postnumb~peabody.2",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "postnumb~prenumb.1 &lt; postnumb~prenumb.2 &amp; postnumb~peabody.1 &lt; postnumb~peabody.2",
+      "number": "H2"
+    }
+  ],
+  "footnotes": [],
+  "name": "legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Legend"
+}

@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 115,
+      "lowerCI": 0.3813411768853633,
+      "mean": 0.5318137446502718,
+      "se": 0.07677312897166323,
+      "upperCI": 0.6822863124151802,
+      "v": "postnumb~prenumb.1"
+    },
+    {
+      "N": 115,
+      "lowerCI": 0.06511841148484684,
+      "mean": 0.23097972024126104,
+      "se": 0.08462467171065748,
+      "upperCI": 0.39684102899767526,
+      "v": "postnumb~peabody.1"
+    },
+    {
+      "N": 115,
+      "lowerCI": 0.1818227062214552,
+      "mean": 0.6118425094828798,
+      "se": 0.21940189036807106,
+      "upperCI": 1.0418623127443043,
+      "v": "postnumb~1.1"
+    },
+    {
+      "N": 125,
+      "lowerCI": 0.5153202368745338,
+      "mean": 0.6378810439522463,
+      "se": 0.06253217306259533,
+      "upperCI": 0.7604418510299589,
+      "v": "postnumb~prenumb.2"
+    },
+    {
+      "N": 125,
+      "lowerCI": -0.09071112627982052,
+      "mean": 0.0629819922557704,
+      "se": 0.07841629731357447,
+      "upperCI": 0.21667511079136131,
+      "v": "postnumb~peabody.2"
+    },
+    {
+      "N": 125,
+      "lowerCI": 0.4744001474778964,
+      "mean": 0.9660700607020745,
+      "se": 0.2508566060919526,
+      "upperCI": 1.4577399739262527,
+      "v": "postnumb~1.2"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed coefficients are standardized."
+    }
+  ],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients for Parameters"
+}

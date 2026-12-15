@@ -1,0 +1,106 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 60,
+      "lowerCI": 31.201396094483833,
+      "mean": 35.808975166405546,
+      "se": 2.3508488463388657,
+      "upperCI": 40.41655423832726,
+      "v": "site1"
+    },
+    {
+      "N": 55,
+      "lowerCI": 27.641758853511046,
+      "mean": 32.746487192620336,
+      "se": 2.604501092558198,
+      "upperCI": 37.85121553172962,
+      "v": "site2"
+    },
+    {
+      "N": 64,
+      "lowerCI": 29.78138858814265,
+      "mean": 34.424254467985264,
+      "se": 2.368852650592025,
+      "upperCI": 39.067120347827874,
+      "v": "site3"
+    },
+    {
+      "N": 43,
+      "lowerCI": 30.784355871388772,
+      "mean": 36.186776851831475,
+      "se": 2.7563878841939506,
+      "upperCI": 41.58919783227418,
+      "v": "site4"
+    },
+    {
+      "N": 18,
+      "lowerCI": 21.08090831966315,
+      "mean": 29.345611324541157,
+      "se": 4.2167626905743845,
+      "upperCI": 37.61031432941917,
+      "v": "site5"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.6404630234887996,
+      "mean": 0.8989687091399193,
+      "se": 0.13189307951073576,
+      "upperCI": 1.157474394791039,
+      "v": "postnumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": -0.4349293767874321,
+      "mean": -0.1345338837501437,
+      "se": 0.15326582294714078,
+      "upperCI": 0.16586160928714472,
+      "v": "prenumb"
+    }
+  ],
+  "footnotes": [],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Coefficient",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients for Groups plus Covariates"
+}

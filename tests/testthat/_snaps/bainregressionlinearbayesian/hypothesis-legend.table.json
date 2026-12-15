@@ -1,0 +1,36 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "hypothesis": "peabody &lt; 0 &amp; prenumb &gt; 0",
+      "number": "H1"
+    },
+    {
+      "hypothesis": "peabody = 0 &amp; postnumb = 0",
+      "number": "H2"
+    },
+    {
+      "hypothesis": "postnumb &gt; 0 &amp; funumb &gt; 0",
+      "number": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "legendTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "number",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "hypothesis",
+        "title": "Hypothesis",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Hypothesis Legend"
+}

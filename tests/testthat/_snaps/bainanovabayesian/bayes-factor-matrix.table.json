@@ -1,0 +1,55 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "H1": 1,
+      "H2": 151.67380077383058,
+      "H3": 7407.419861380596,
+      "hypothesis": "H1"
+    },
+    {
+      "H1": 0.00659309646687866,
+      "H2": 1,
+      "H3": 48.83783371675522,
+      "hypothesis": "H2"
+    },
+    {
+      "H1": 0.00013499977302672026,
+      "H2": 0.020475928678567113,
+      "H3": 0.9999999999999999,
+      "hypothesis": "H3"
+    }
+  ],
+  "footnotes": [],
+  "name": "bainContainer_bayesFactorMatrix",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "hypothesis",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H1",
+        "title": "H1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H2",
+        "title": "H2",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "H3",
+        "title": "H3",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayes Factor Matrix"
+}

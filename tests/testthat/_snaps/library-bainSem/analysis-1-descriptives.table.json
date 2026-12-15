@@ -1,0 +1,154 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 240,
+      "lowerCI": 0.6433339537786114,
+      "mean": 0.7104508380608913,
+      "se": 0.034243937547674026,
+      "upperCI": 0.7775677223431712,
+      "v": "A=~Ab"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.7632943893512685,
+      "mean": 0.8114029271631432,
+      "se": 0.02454562338458702,
+      "upperCI": 0.859511464975018,
+      "v": "A=~Al"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.7941225803819605,
+      "mean": 0.8370936249288959,
+      "se": 0.021924405185955263,
+      "upperCI": 0.8800646694758314,
+      "v": "A=~Af"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.8769727386511904,
+      "mean": 0.9061332637337662,
+      "se": 0.014878092308119092,
+      "upperCI": 0.9352937888163421,
+      "v": "A=~An"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.6287429282289938,
+      "mean": 0.6980414321625508,
+      "se": 0.03535702925164682,
+      "upperCI": 0.7673399360961077,
+      "v": "A=~Ar"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.837424921519763,
+      "mean": 0.8731170071191515,
+      "se": 0.018210582378514664,
+      "upperCI": 0.90880909271854,
+      "v": "A=~Ac"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.7076188044533026,
+      "mean": 0.7658396530931378,
+      "se": 0.02970506044961739,
+      "upperCI": 0.8240605017329731,
+      "v": "B=~Bb"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.5687998501468672,
+      "mean": 0.6476697832335169,
+      "se": 0.040240501207555714,
+      "upperCI": 0.7265397163201666,
+      "v": "B=~Bl"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.7604160469006863,
+      "mean": 0.8101848637349238,
+      "se": 0.025392720084046257,
+      "upperCI": 0.8599536805691613,
+      "v": "B=~Bf"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.8531155659470648,
+      "mean": 0.8878986580406384,
+      "se": 0.01774680165959074,
+      "upperCI": 0.9226817501342119,
+      "v": "B=~Bn"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.6540778233657691,
+      "mean": 0.7205676899809025,
+      "se": 0.0339240246961663,
+      "upperCI": 0.7870575565960358,
+      "v": "B=~Br"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.7819303317902965,
+      "mean": 0.8282004067217321,
+      "se": 0.023607614882930575,
+      "upperCI": 0.8744704816531678,
+      "v": "B=~Bc"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed coefficients are standardized."
+    }
+  ],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients for Parameters"
+}

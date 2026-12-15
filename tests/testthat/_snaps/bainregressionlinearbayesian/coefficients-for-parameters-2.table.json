@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 240,
+      "lowerCI": 0.4940989748833471,
+      "mean": 0.621254756578271,
+      "se": 0.0648765909465238,
+      "upperCI": 0.7484105382731949,
+      "v": "prenumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": 0.131783988339985,
+      "mean": 0.18756686661019764,
+      "se": 0.028461175159452366,
+      "upperCI": 0.24334974488041028,
+      "v": "funumb"
+    },
+    {
+      "N": 240,
+      "lowerCI": -0.0015190588748947298,
+      "mean": 0.08185920417662833,
+      "se": 0.042540711823890735,
+      "upperCI": 0.16523746722815139,
+      "v": "peabody"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The displayed coefficients are unstandardized."
+    }
+  ],
+  "name": "bainContainer_descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "v",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Coefficient",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Coefficients for Parameters"
+}
