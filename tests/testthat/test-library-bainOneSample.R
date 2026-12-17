@@ -6,7 +6,7 @@ context("Library: bainOneSample")
 test_that("BainTTestBayesianOneSample results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "bainOneSample.jasp")
+  jaspFile <- jaspTools::examplePath("bainOneSample.jasp", source = "library")
   opts <- jaspTools::analysisOptions(jaspFile)
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
