@@ -2,290 +2,366 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBain 0.95.0\n"
 "POT-Creation-Date: 2025-06-21 03:38\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-22 21:57+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/jaspbain-r/"
+"et/>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Bain does not accept factor levels that contain spaces. Please remove the spaces from your factor levels to continue."
 msgstr ""
+"Bain ei aktsepteeri tühikuid sisaldavaid faktoritasemeid. Jätkamiseks "
+"eemaldage faktoritasemetest tühikud."
 
 msgid "An error occurred in the call to lavaan: %1$s. Please double check if the variables in lavaan syntax match the variables in your data set."
 msgstr ""
+"Lavaani väljakutsel tekkis viga: %1$s. Kontrollige, kas lavaani süntaksis "
+"olevad tunnused vastavad teie andmestiku tunnustele."
 
 msgid "An error occurred in the analysis: Lavaan could not compute the standard errors because the information matrix could not be inverted. This may be a symptom that the model is not identified."
 msgstr ""
+"Analüüsis tekkis viga: lavaan ei saanud standardvigu arvutada, sest "
+"informatsioonimaatriksit ei õnnestunud pöörata. See võib viidata sellele, et "
+"mudel ei ole identifitseeritav."
 
 msgid "The fixed factor has too many levels for a Bain analysis."
-msgstr ""
+msgstr "Fikseeritud faktoril on Baini analüüsi jaoks liiga palju tasemeid."
 
 msgid "An error occurred in the analysis:<br>%1$s<br><br>Please double check if the variables in the 'Model Contraints' section match the variables in your data set."
 msgstr ""
+"Analüüsis tekkis viga:<br>%1$s<br><br>Kontrollige, kas jaotise 'Mudeli "
+"piirangud' tunnused vastavad teie andmestiku tunnustele."
 
 msgid "Hypothesis"
-msgstr ""
+msgstr "Hüpotees"
 
 msgid "H%i"
-msgstr ""
+msgstr "H%i"
 
 msgid "H1"
-msgstr ""
+msgstr "H1"
 
 msgid "Bain Independent Samples Welch's T-Test"
-msgstr ""
+msgstr "Baini sõltumatute valimite Welchi t-test"
 
 msgid "Bain Paired Samples T-Test"
-msgstr ""
+msgstr "Baini paarisvalimite t-test"
 
 msgid "Bain One Sample T-test"
-msgstr ""
+msgstr "Baini ühe valimi t-test"
 
 msgid "Bain ANOVA"
-msgstr ""
+msgstr "Baini ANOVA"
 
 msgid "Bain ANCOVA"
-msgstr ""
+msgstr "Baini ANCOVA"
 
 msgid "Bain Linear Regression"
-msgstr ""
+msgstr "Baini lineaarne regressioon"
 
 msgid "Bain Structural Equation Model"
-msgstr ""
+msgstr "Baini struktuurivõrrandite mudel"
 
 msgid "BF"
-msgstr ""
+msgstr "BF"
 
 msgid "Posterior probability"
-msgstr ""
+msgstr "Järeltõenäosus"
 
 msgid "The alternative hypothesis H1 specifies that the mean is unequal to %s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et keskmine ei võrdu väärtusega %s. "
+"Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean is bigger than %s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et keskmine on suurem kui %s. "
+"Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean is smaller than %s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et keskmine on väiksem kui %s. "
+"Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The hypothesis H1 specifies that the mean is bigger than %1$s and the hypothesis H2 specifies that the mean is smaller than %1$s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Hüpotees H1 väidab, et keskmine on suurem kui %1$s, ja hüpotees H2 väidab, "
+"et keskmine on väiksem kui %1$s. Järeltõenäosused põhinevad võrdsetel "
+"eeltõenäosustel."
 
 msgid "The null hypothesis H0 with test value %1$s is tested against the other hypotheses. H1 states that the mean is bigger than %1$s and H2 states that the mean is smaller than %1$s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Nullhüpoteesi H0 testväärtusega %1$s testitakse teiste hüpoteeside vastu. H1 "
+"väidab, et keskmine on suurem kui %1$s, ja H2 väidab, et keskmine on väiksem "
+"kui %1$s. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean of group 1 is unequal to the mean of group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et rühma 1 keskmine ei võrdu rühma 2 "
+"keskmisega. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean of group 1 is smaller than the mean of group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et rühma 1 keskmine on väiksem kui rühma 2 "
+"keskmine. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that mean of group 1 is bigger than the mean of group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et rühma 1 keskmine on suurem kui rühma 2 "
+"keskmine. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The hypothesis H1 specifies that the mean of group 1 is bigger than the mean of group 2. The hypothesis H2 specifies that the mean in group 1 is smaller than the mean in group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Hüpotees H1 väidab, et rühma 1 keskmine on suurem kui rühma 2 keskmine. "
+"Hüpotees H2 väidab, et rühma 1 keskmine on väiksem kui rühma 2 keskmine. "
+"Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The null hypothesis H0 (equal group means) is tested against H1 (first mean larger than second mean) and H2 (first mean smaller than second mean). The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Nullhüpoteesi H0 (rühmade keskmised on võrdsed) testitakse hüpoteeside H1 "
+"(esimene keskmine on suurem kui teine) ja H2 (esimene keskmine on väiksem "
+"kui teine) vastu. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean of variable 1 is unequal to the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et tunnuse 1 keskmine ei võrdu tunnuse 2 "
+"keskmisega. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean of variable 1 is bigger than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et tunnuse 1 keskmine on suurem kui "
+"tunnuse 2 keskmine. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The alternative hypothesis H1 specifies that the mean of variable 1 is smaller than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternatiivne hüpotees H1 väidab, et tunnuse 1 keskmine on väiksem kui "
+"tunnuse 2 keskmine. Järeltõenäosused põhinevad võrdsetel eeltõenäosustel."
 
 msgid "The hypothesis H1 specifies that the mean of variable 1 is bigger than the mean of variable 2, while the hypothesis H2 specifies that it is smaller. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Hüpotees H1 väidab, et tunnuse 1 keskmine on suurem kui tunnuse 2 keskmine, "
+"hüpotees H2 aga, et see on väiksem. Järeltõenäosused põhinevad võrdsetel "
+"eeltõenäosustel."
 
 msgid "The null hypothesis H0 with equal means is tested against the other hypotheses. The alternative hypothesis H1 states that the mean of variable 1 is bigger than the mean of variable 2. The alternative hypothesis H2 states that the mean of variable 1 is smaller than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Võrdsete keskmistega nullhüpoteesi H0 testitakse teiste hüpoteeside vastu. "
+"Alternatiivne hüpotees H1 väidab, et tunnuse 1 keskmine on suurem kui "
+"tunnuse 2 keskmine. Alternatiivne hüpotees H2 väidab, et tunnuse 1 keskmine "
+"on väiksem kui tunnuse 2 keskmine. Järeltõenäosused põhinevad võrdsetel "
+"eeltõenäosustel."
 
 msgid "BF.u"
-msgstr ""
+msgstr "BF.u"
 
 msgid "BF.c"
-msgstr ""
+msgstr "BF.c"
 
 msgid "PMP a"
-msgstr ""
+msgstr "PMP a"
 
 msgid "PMP b"
-msgstr ""
+msgstr "PMP b"
 
 msgid "PMP c"
-msgstr ""
+msgstr "PMP c"
 
 msgid "BF.u denotes the Bayes factor of the hypothesis at hand versus the unconstrained hypothesis Hu. \n                        BF.c denotes the Bayes factor of the hypothesis at hand versus its complement. \n                        PMPa contains the posterior model probabilities of the hypotheses specified. \n                        PMPb adds Hu, the unconstrained hypothesis. \n                        PMPc adds Hc, the complement of the union of the hypotheses specified. \n                        All PMPs are based on equal prior model probabilities."
 msgstr ""
+"BF.u tähistab vaadeldava hüpoteesi Bayesi faktorit piiranguteta hüpoteesi Hu "
+"suhtes. \n"
+"                        BF.c tähistab vaadeldava hüpoteesi Bayesi faktorit "
+"selle täiendi suhtes. \n"
+"                        PMPa sisaldab määratud hüpoteeside mudelite "
+"järeltõenäosusi. \n"
+"                        PMPb lisab Hu, piiranguteta hüpoteesi. \n"
+"                        PMPc lisab Hc, määratud hüpoteeside ühendi täiendi. "
+"\n"
+"                        Kõik PMP-d põhinevad mudelite võrdsetel "
+"eeltõenäosustel."
 
 msgid "Results not computed: %1$s."
-msgstr ""
+msgstr "Tulemusi ei arvutatud: %1$s."
 
 msgid "Variable contains missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Tunnus sisaldab puuduvaid väärtusi; neid väärtusi sisaldavad read jäetakse "
+"analüüsist välja."
 
 msgid "H0: Equal"
-msgstr ""
+msgstr "H0: võrdne"
 
 msgid "H1: Not equal"
-msgstr ""
+msgstr "H1: mittevõrdne"
 
 msgid "H1: Bigger"
-msgstr ""
+msgstr "H1: suurem"
 
 msgid "H1: Smaller"
-msgstr ""
+msgstr "H1: väiksem"
 
 msgid "H2: Smaller"
-msgstr ""
+msgstr "H2: väiksem"
 
 msgid "Results not computed: %s"
-msgstr ""
+msgstr "Tulemusi ei arvutatud: %s"
 
 msgid "Both variables contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Mõlemad tunnused sisaldavad puuduvaid väärtusi; neid väärtusi sisaldavad "
+"read jäetakse analüüsist välja."
 
 msgid "The variable %s contains missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Tunnus %s sisaldab puuduvaid väärtusi; neid väärtusi sisaldavad read "
+"jäetakse analüüsist välja."
 
 msgid "Results not computed: The variables in this pair are the same."
-msgstr ""
+msgstr "Tulemusi ei arvutatud: selle paari tunnused on samad."
 
 msgid "Results not computed: The pair is incomplete."
-msgstr ""
+msgstr "Tulemusi ei arvutatud: paar on puudulik."
 
 msgid "The variables %1$s contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Tunnused %1$s sisaldavad puuduvaid väärtusi; neid väärtusi sisaldavad read "
+"jäetakse analüüsist välja."
 
 msgid "<b>Warning.</b>"
-msgstr ""
+msgstr "<b>Hoiatus.</b>"
 
 msgid "The variables %1$s and %2$s contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Tunnused %1$s ja %2$s sisaldavad puuduvaid väärtusi; neid väärtusi "
+"sisaldavad read jäetakse analüüsist välja."
 
 msgid "The variable %1$s contains missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Tunnus %1$s sisaldab puuduvaid väärtusi; neid väärtusi sisaldavad read "
+"jäetakse analüüsist välja."
 
 msgid "H%1$i"
-msgstr ""
+msgstr "H%1$i"
 
 msgid "Hu"
-msgstr ""
+msgstr "Hu"
 
 msgid "Hc"
-msgstr ""
+msgstr "Hc"
 
 msgid "<b>Warning</b>"
-msgstr ""
+msgstr "<b>Hoiatus</b>"
 
 msgid "The entered model constraints are incompatible with the data and therefore the computed results contain NaNs."
 msgstr ""
+"Sisestatud mudeli piirangud ei sobi andmetega ja seetõttu sisaldavad "
+"arvutatud tulemused NaN-väärtusi."
 
 msgid "<b>Your hypotheses (almost) completely cover the parameter space. Therefore instead of PMPc, you should interpret PMPa.</b>"
 msgstr ""
+"<b>Teie hüpoteesid katavad parameetriruumi (peaaegu) täielikult. Seetõttu "
+"peaksite PMPc asemel tõlgendama PMPa-d.</b>"
 
 msgid "Bayes Factor Matrix"
-msgstr ""
+msgstr "Bayesi faktorite maatriks"
 
 msgid "Coefficients for Groups plus Covariates"
-msgstr ""
+msgstr "Rühmade ja kovariaatide kordajad"
 
 msgid "Coefficients for Parameters"
-msgstr ""
+msgstr "Parameetrite kordajad"
 
 msgid "Descriptive Statistics"
-msgstr ""
+msgstr "Kirjeldav statistika"
 
 msgid "Coefficient"
-msgstr ""
+msgstr "Kordaja"
 
 msgid "Mean"
-msgstr ""
+msgstr "Keskmine"
 
 msgid "%.0f%% Credible Interval"
-msgstr ""
+msgstr "%.0f%% usutavusvahemik"
 
 msgid "Group"
-msgstr ""
+msgstr "Rühm"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgid "SE"
-msgstr ""
+msgstr "SE"
 
 msgid "Lower"
-msgstr ""
+msgstr "Alumine"
 
 msgid "Upper"
-msgstr ""
+msgstr "Ülemine"
 
 msgid "The displayed coefficients are standardized."
-msgstr ""
+msgstr "Kuvatud kordajad on standarditud."
 
 msgid "The displayed coefficients are unstandardized."
-msgstr ""
+msgstr "Kuvatud kordajad on standardimata."
 
 msgid "The results for this variable were not computed."
-msgstr ""
+msgstr "Selle tunnuse tulemusi ei arvutatud."
 
 msgid "Posterior Probabilities"
-msgstr ""
+msgstr "Järeltõenäosused"
 
 msgid "Plotting not possible: the results for this variable were not computed."
-msgstr ""
+msgstr "Joonistamine pole võimalik: selle tunnuse tulemusi ei arvutatud."
 
 msgid "Plotting not possible: %1$s"
-msgstr ""
+msgstr "Joonistamine pole võimalik: %1$s"
 
 msgid "Plotting not possible: the results could not be computed."
-msgstr ""
+msgstr "Joonistamine pole võimalik: tulemusi ei õnnestunud arvutada."
 
 msgid "Descriptive Plots"
-msgstr ""
+msgstr "Kirjeldavad graafikud"
 
 msgid "Descriptives Plot"
-msgstr ""
+msgstr "Kirjeldav graafik"
 
 msgid "Adjusted Means"
-msgstr ""
+msgstr "Kohandatud keskmised"
 
 msgid "Difference"
-msgstr ""
+msgstr "Vahe"
 
 msgid "H0"
-msgstr ""
+msgstr "H0"
 
 msgid "H2"
-msgstr ""
+msgstr "H2"
 
 msgid "H"
-msgstr ""
+msgstr "H"
 
 msgid "Excluding Hu and Hc"
-msgstr ""
+msgstr "Ilma Hu ja Hc-ta"
 
 msgid "Including Hc"
-msgstr ""
+msgstr "Koos Hc-ga"
 
 msgid "Including Hu"
-msgstr ""
+msgstr "Koos Hu-ga"
 
 msgid "Path Diagram"
-msgstr ""
+msgstr "Radade diagramm"
 
 msgid "Group: %1$s"
-msgstr ""
+msgstr "Rühm: %1$s"
 
 msgid "An error occurred while creating this plot:<br>%1$s."
-msgstr ""
+msgstr "Selle graafiku loomisel tekkis viga:<br>%1$s."
