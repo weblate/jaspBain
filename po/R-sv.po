@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBain 0.96.3\n"
 "POT-Creation-Date: 2026-04-25 04:18\n"
-"PO-Revision-Date: 2027-01-02 06:18+0000\n"
+"PO-Revision-Date: 2027-01-02 08:58+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbain-r/"
@@ -30,13 +30,13 @@ msgid "An error occurred in the analysis:<br>%1$s<br><br>Please double check if 
 msgstr ""
 
 msgid "Hypothesis"
-msgstr ""
+msgstr "Hypotes"
 
 msgid "H%i"
 msgstr ""
 
 msgid "H1"
-msgstr ""
+msgstr "H1"
 
 msgid "Bain Independent Samples Welch's T-Test"
 msgstr ""
