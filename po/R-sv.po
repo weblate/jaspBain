@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBain 0.96.3\n"
 "POT-Creation-Date: 2026-04-25 04:18\n"
-"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbain-r/"
@@ -42,7 +42,7 @@ msgid "Hypothesis"
 msgstr "Hypotes"
 
 msgid "H%i"
-msgstr ""
+msgstr "H%i"
 
 msgid "H1"
 msgstr "H1"
@@ -69,7 +69,7 @@ msgid "Bain Structural Equation Model"
 msgstr "Bain: modell med strukturella ekvationer"
 
 msgid "BF"
-msgstr ""
+msgstr "BF"
 
 msgid "Posterior probability"
 msgstr ""
@@ -243,7 +243,7 @@ msgstr ""
 "bort i analysen."
 
 msgid "<b>Warning.</b>"
-msgstr ""
+msgstr "<b>Varning.</b>"
 
 msgid "The variables %1$s and %2$s contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
@@ -287,10 +287,10 @@ msgid "Coefficients for Parameters"
 msgstr "Koefficienter för parametrar"
 
 msgid "Descriptive Statistics"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "Coefficient"
-msgstr ""
+msgstr "Koefficient"
 
 msgid "Mean"
 msgstr "Medelvärde"
@@ -299,10 +299,10 @@ msgid "%.0f%% Credible Interval"
 msgstr ""
 
 msgid "Group"
-msgstr ""
+msgstr "Grupp"
 
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgid "SD"
 msgstr "Standardavvikelse"
@@ -370,7 +370,7 @@ msgid "Including Hu"
 msgstr "Med Hu"
 
 msgid "Path Diagram"
-msgstr ""
+msgstr "Stigdiagram"
 
 msgid "Group: %1$s"
 msgstr "Grupp: %1$s"
