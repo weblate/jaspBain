@@ -36,7 +36,7 @@ BainAnovaBayesian <- function(
           model = "",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 290123,
+          seed = 335854,
           standardized = FALSE,
           ...) {
 

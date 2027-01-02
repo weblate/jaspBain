@@ -35,7 +35,7 @@ BainTTestBayesianPairedSamples <- function(
           pairs = list(),
           plotHeight = 320,
           plotWidth = 480,
-          seed = 274346,
+          seed = 768863,
           ...) {
 
    options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)

@@ -35,7 +35,7 @@ BainTTestBayesianIndependentSamples <- function(
           hypothesis = "equalNotEqual",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 460918,
+          seed = 517305,
           variables = list(types = list(), value = list()),
           ...) {
 

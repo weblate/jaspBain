@@ -34,7 +34,7 @@ BainTTestBayesianOneSample <- function(
           hypothesis = "equalNotEqual",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 565699,
+          seed = 722904,
           testValue = 0,
           variables = list(types = list(), value = list()),
           ...) {

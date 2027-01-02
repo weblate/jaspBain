@@ -35,7 +35,7 @@ BainRegressionLinearBayesian <- function(
           model = "",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 892227,
+          seed = 10032,
           standardized = FALSE,
           ...) {
 

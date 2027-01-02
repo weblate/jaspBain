@@ -20,7 +20,7 @@ BainSemBayesian(
   pathDiagramLegend = FALSE,
   plotHeight = 320,
   plotWidth = 480,
-  seed = 368830,
+  seed = 13604,
   standardized = FALSE,
   syntax = list(columns = list(), model = "", modelOriginal = ""),
   ...

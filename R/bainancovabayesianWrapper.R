@@ -37,7 +37,7 @@ BainAncovaBayesian <- function(
           model = "",
           plotHeight = 320,
           plotWidth = 480,
-          seed = 606487,
+          seed = 763804,
           standardized = FALSE,
           ...) {
 
