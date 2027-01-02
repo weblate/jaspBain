@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspBain 0.96.3\n"
 "POT-Creation-Date: 2026-04-25 04:18\n"
-"PO-Revision-Date: 2027-01-02 08:58+0000\n"
+"PO-Revision-Date: 2027-01-02 09:09+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspbain-r/"
@@ -16,18 +16,27 @@ msgstr ""
 
 msgid "Bain does not accept factor levels that contain spaces. Please remove the spaces from your factor levels to continue."
 msgstr ""
+"Bain accepterar inte faktornivåer som innehåller mellanslag. Ta bort "
+"mellanslagen från faktornivåerna för att fortsätta."
 
 msgid "An error occurred in the call to lavaan: %1$s. Please double check if the variables in lavaan syntax match the variables in your data set."
 msgstr ""
+"Ett fel inträffade vid anropet till lavaan: %1$s. Kontrollera att "
+"variablerna i lavaan-syntaxen motsvarar variablerna i datamängden."
 
 msgid "An error occurred in the analysis: Lavaan could not compute the standard errors because the information matrix could not be inverted. This may be a symptom that the model is not identified."
 msgstr ""
+"Ett fel inträffade i analysen: Lavaan kunde inte beräkna standardfelen "
+"eftersom informationsmatrisen inte kunde inverteras. Detta kan tyda på att "
+"modellen inte är identifierad."
 
 msgid "The fixed factor has too many levels for a Bain analysis."
-msgstr ""
+msgstr "Den fasta faktorn har för många nivåer för en Bain-analys."
 
 msgid "An error occurred in the analysis:<br>%1$s<br><br>Please double check if the variables in the 'Model Contraints' section match the variables in your data set."
 msgstr ""
+"Ett fel inträffade i analysen:<br>%1$s<br><br>Kontrollera att variablerna i "
+"avsnittet ”Modellrestriktioner” motsvarar variablerna i datamängden."
 
 msgid "Hypothesis"
 msgstr "Hypotes"
@@ -39,25 +48,25 @@ msgid "H1"
 msgstr "H1"
 
 msgid "Bain Independent Samples Welch's T-Test"
-msgstr ""
+msgstr "Bain: Welchs t-test för oberoende stickprov"
 
 msgid "Bain Paired Samples T-Test"
-msgstr ""
+msgstr "Bain: t-test för parade stickprov"
 
 msgid "Bain One Sample T-test"
-msgstr ""
+msgstr "Bain: t-test för ett stickprov"
 
 msgid "Bain ANOVA"
-msgstr ""
+msgstr "Bain: ANOVA"
 
 msgid "Bain ANCOVA"
-msgstr ""
+msgstr "Bain: ANCOVA"
 
 msgid "Bain Linear Regression"
-msgstr ""
+msgstr "Bain: linjär regression"
 
 msgid "Bain Structural Equation Model"
-msgstr ""
+msgstr "Bain: modell med strukturella ekvationer"
 
 msgid "BF"
 msgstr ""
@@ -67,141 +76,215 @@ msgstr ""
 
 msgid "The alternative hypothesis H1 specifies that the mean is unequal to %s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet inte är lika med %s. De "
+"posteriora sannolikheterna bygger på lika stora priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean is bigger than %s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet är större än %s. De posteriora "
+"sannolikheterna bygger på lika stora priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean is smaller than %s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet är mindre än %s. De posteriora "
+"sannolikheterna bygger på lika stora priorsannolikheter."
 
 msgid "The hypothesis H1 specifies that the mean is bigger than %1$s and the hypothesis H2 specifies that the mean is smaller than %1$s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Hypotesen H1 anger att medelvärdet är större än %1$s och hypotesen H2 anger "
+"att medelvärdet är mindre än %1$s. De posteriora sannolikheterna bygger på "
+"lika stora priorsannolikheter."
 
 msgid "The null hypothesis H0 with test value %1$s is tested against the other hypotheses. H1 states that the mean is bigger than %1$s and H2 states that the mean is smaller than %1$s. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Nollhypotesen H0 med testvärdet %1$s prövas mot de andra hypoteserna. H1 "
+"anger att medelvärdet är större än %1$s och H2 anger att medelvärdet är "
+"mindre än %1$s. De posteriora sannolikheterna bygger på lika stora "
+"priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean of group 1 is unequal to the mean of group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet i grupp 1 inte är lika med "
+"medelvärdet i grupp 2. De posteriora sannolikheterna bygger på lika stora "
+"priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean of group 1 is smaller than the mean of group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet i grupp 1 är mindre än "
+"medelvärdet i grupp 2. De posteriora sannolikheterna bygger på lika stora "
+"priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that mean of group 1 is bigger than the mean of group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet i grupp 1 är större än "
+"medelvärdet i grupp 2. De posteriora sannolikheterna bygger på lika stora "
+"priorsannolikheter."
 
 msgid "The hypothesis H1 specifies that the mean of group 1 is bigger than the mean of group 2. The hypothesis H2 specifies that the mean in group 1 is smaller than the mean in group 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Hypotesen H1 anger att medelvärdet i grupp 1 är större än medelvärdet i "
+"grupp 2. Hypotesen H2 anger att medelvärdet i grupp 1 är mindre än "
+"medelvärdet i grupp 2. De posteriora sannolikheterna bygger på lika stora "
+"priorsannolikheter."
 
 msgid "The null hypothesis H0 (equal group means) is tested against H1 (first mean larger than second mean) and H2 (first mean smaller than second mean). The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Nollhypotesen H0 (lika gruppmedelvärden) prövas mot H1 (det första "
+"medelvärdet är större än det andra) och H2 (det första medelvärdet är mindre "
+"än det andra). De posteriora sannolikheterna bygger på lika stora "
+"priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean of variable 1 is unequal to the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet för variabel 1 inte är lika med "
+"medelvärdet för variabel 2. De posteriora sannolikheterna bygger på lika "
+"stora priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean of variable 1 is bigger than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet för variabel 1 är större än "
+"medelvärdet för variabel 2. De posteriora sannolikheterna bygger på lika "
+"stora priorsannolikheter."
 
 msgid "The alternative hypothesis H1 specifies that the mean of variable 1 is smaller than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Alternativhypotesen H1 anger att medelvärdet för variabel 1 är mindre än "
+"medelvärdet för variabel 2. De posteriora sannolikheterna bygger på lika "
+"stora priorsannolikheter."
 
 msgid "The hypothesis H1 specifies that the mean of variable 1 is bigger than the mean of variable 2, while the hypothesis H2 specifies that it is smaller. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Hypotesen H1 anger att medelvärdet för variabel 1 är större än medelvärdet "
+"för variabel 2, medan hypotesen H2 anger att det är mindre. De posteriora "
+"sannolikheterna bygger på lika stora priorsannolikheter."
 
 msgid "The null hypothesis H0 with equal means is tested against the other hypotheses. The alternative hypothesis H1 states that the mean of variable 1 is bigger than the mean of variable 2. The alternative hypothesis H2 states that the mean of variable 1 is smaller than the mean of variable 2. The posterior probabilities are based on equal prior probabilities."
 msgstr ""
+"Nollhypotesen H0 med lika medelvärden prövas mot de andra hypoteserna. "
+"Alternativhypotesen H1 anger att medelvärdet för variabel 1 är större än "
+"medelvärdet för variabel 2. Alternativhypotesen H2 anger att medelvärdet för "
+"variabel 1 är mindre än medelvärdet för variabel 2. De posteriora "
+"sannolikheterna bygger på lika stora priorsannolikheter."
 
 msgid "BF.u"
-msgstr ""
+msgstr "BF.u"
 
 msgid "BF.c"
-msgstr ""
+msgstr "BF.c"
 
 msgid "PMP a"
-msgstr ""
+msgstr "PMP a"
 
 msgid "PMP b"
-msgstr ""
+msgstr "PMP b"
 
 msgid "PMP c"
-msgstr ""
+msgstr "PMP c"
 
 msgid "BF.u denotes the Bayes factor of the hypothesis at hand versus the unconstrained hypothesis Hu. \n                        BF.c denotes the Bayes factor of the hypothesis at hand versus its complement. \n                        PMPa contains the posterior model probabilities of the hypotheses specified. \n                        PMPb adds Hu, the unconstrained hypothesis. \n                        PMPc adds Hc, the complement of the union of the hypotheses specified. \n                        All PMPs are based on equal prior model probabilities."
 msgstr ""
+"BF.u betecknar bayesfaktorn för den aktuella hypotesen jämfört med den "
+"orestrikterade hypotesen Hu. \n"
+"                        BF.c betecknar bayesfaktorn för den aktuella "
+"hypotesen jämfört med dess komplement. \n"
+"                        PMPa innehåller de posteriora modellsannolikheterna "
+"för de angivna hypoteserna. \n"
+"                        PMPb lägger till Hu, den orestrikterade hypotesen. \n"
+"                        PMPc lägger till Hc, komplementet till unionen av de "
+"angivna hypoteserna. \n"
+"                        Alla PMP bygger på lika stora priorsannolikheter för "
+"modellerna."
 
 msgid "Results not computed: %1$s."
-msgstr ""
+msgstr "Resultaten beräknades inte: %1$s."
 
 msgid "Variable contains missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Variabeln innehåller saknade värden. Raderna med dessa värden tas bort i "
+"analysen."
 
 msgid "H0: Equal"
-msgstr ""
+msgstr "H0: Lika"
 
 msgid "H1: Not equal"
-msgstr ""
+msgstr "H1: Olika"
 
 msgid "H1: Bigger"
-msgstr ""
+msgstr "H1: Större"
 
 msgid "H1: Smaller"
-msgstr ""
+msgstr "H1: Mindre"
 
 msgid "H2: Smaller"
-msgstr ""
+msgstr "H2: Mindre"
 
 msgid "Results not computed: %s"
-msgstr ""
+msgstr "Resultaten beräknades inte: %s"
 
 msgid "Both variables contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Båda variablerna innehåller saknade värden. Raderna med dessa värden tas "
+"bort i analysen."
 
 msgid "The variable %s contains missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Variabeln %s innehåller saknade värden. Raderna med dessa värden tas bort i "
+"analysen."
 
 msgid "Results not computed: The variables in this pair are the same."
-msgstr ""
+msgstr "Resultaten beräknades inte: Variablerna i detta par är desamma."
 
 msgid "Results not computed: The pair is incomplete."
-msgstr ""
+msgstr "Resultaten beräknades inte: Paret är ofullständigt."
 
 msgid "The variables %1$s contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Variablerna %1$s innehåller saknade värden. Raderna med dessa värden tas "
+"bort i analysen."
 
 msgid "<b>Warning.</b>"
 msgstr ""
 
 msgid "The variables %1$s and %2$s contain missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Variablerna %1$s och %2$s innehåller saknade värden. Raderna med dessa "
+"värden tas bort i analysen."
 
 msgid "The variable %1$s contains missing values, the rows containing these values are removed in the analysis."
 msgstr ""
+"Variabeln %1$s innehåller saknade värden. Raderna med dessa värden tas bort "
+"i analysen."
 
 msgid "H%1$i"
-msgstr ""
+msgstr "H%1$i"
 
 msgid "Hu"
-msgstr ""
+msgstr "Hu"
 
 msgid "Hc"
-msgstr ""
+msgstr "Hc"
 
 msgid "<b>Warning</b>"
-msgstr ""
+msgstr "<b>Varning</b>"
 
 msgid "The entered model constraints are incompatible with the data and therefore the computed results contain NaNs."
 msgstr ""
+"De angivna modellrestriktionerna är oförenliga med data, och därför "
+"innehåller de beräknade resultaten NaN-värden."
 
 msgid "<b>Your hypotheses (almost) completely cover the parameter space. Therefore instead of PMPc, you should interpret PMPa.</b>"
 msgstr ""
+"<b>Dina hypoteser täcker (nästan) hela parameterrummet. Därför bör du tolka "
+"PMPa i stället för PMPc.</b>"
 
 msgid "Bayes Factor Matrix"
-msgstr ""
+msgstr "Bayesfaktormatris"
 
 msgid "Coefficients for Groups plus Covariates"
-msgstr ""
+msgstr "Koefficienter för grupper och kovariater"
 
 msgid "Coefficients for Parameters"
-msgstr ""
+msgstr "Koefficienter för parametrar"
 
 msgid "Descriptive Statistics"
 msgstr ""
@@ -234,61 +317,63 @@ msgid "Upper"
 msgstr "Övre"
 
 msgid "The displayed coefficients are standardized."
-msgstr ""
+msgstr "De visade koefficienterna är standardiserade."
 
 msgid "The displayed coefficients are unstandardized."
-msgstr ""
+msgstr "De visade koefficienterna är ostandardiserade."
 
 msgid "The results for this variable were not computed."
-msgstr ""
+msgstr "Resultaten för denna variabel beräknades inte."
 
 msgid "Posterior Probabilities"
 msgstr ""
 
 msgid "Plotting not possible: the results for this variable were not computed."
 msgstr ""
+"Det går inte att rita diagrammet: Resultaten för denna variabel beräknades "
+"inte."
 
 msgid "Plotting not possible: %1$s"
 msgstr ""
 
 msgid "Plotting not possible: the results could not be computed."
-msgstr ""
+msgstr "Det går inte att rita diagrammet: Resultaten kunde inte beräknas."
 
 msgid "Descriptive Plots"
-msgstr ""
+msgstr "Diagram för beskrivande statistik"
 
 msgid "Descriptives Plot"
 msgstr ""
 
 msgid "Adjusted Means"
-msgstr ""
+msgstr "Justerade medelvärden"
 
 msgid "Difference"
 msgstr ""
 
 msgid "H0"
-msgstr ""
+msgstr "H0"
 
 msgid "H2"
-msgstr ""
+msgstr "H2"
 
 msgid "H"
 msgstr ""
 
 msgid "Excluding Hu and Hc"
-msgstr ""
+msgstr "Utan Hu och Hc"
 
 msgid "Including Hc"
-msgstr ""
+msgstr "Med Hc"
 
 msgid "Including Hu"
-msgstr ""
+msgstr "Med Hu"
 
 msgid "Path Diagram"
 msgstr ""
 
 msgid "Group: %1$s"
-msgstr ""
+msgstr "Grupp: %1$s"
 
 msgid "An error occurred while creating this plot:<br>%1$s."
-msgstr ""
+msgstr "Ett fel inträffade när diagrammet skapades:<br>%1$s."
